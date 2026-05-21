@@ -1,1 +1,2 @@
-This is a little code I whipped up to make a pannable map from the inner sphere. I gave up when I realized that I couldn't get scrolling to work properly due to browsers awful handling of element boundaries, dictating that I completely redo how I mathematically draw the map. This project made me realize that I simply despise Javascript for the layercake of bullshit required for cool UX.
+# Inner Sphere Map
+This is a little code I whipped up to make a pannable map for the Inner Sphere. I never finished this, and honstly I don't intend to anymore.
