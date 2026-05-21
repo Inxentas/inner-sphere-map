@@ -1,0 +1,932 @@
+[
+  {
+    "tag": "A",
+    "name": "No Record",
+    "comment": "I think this means No Record",
+    "": ""
+  },
+  {
+    "tag": "AG",
+    "name": "Alliance of Galedon",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "AML",
+    "name": "Alyina Mercantile League",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "AE",
+    "name": "Amaris Empire",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "ALC",
+    "name": "Arc-Royal Liberty Coalition",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "AuC",
+    "name": "Aurigan Coalition",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "AP",
+    "name": "Axumite Providence",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "AB",
+    "name": "Azami Brotherhood",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CDP",
+    "name": "Calderon Protectorate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CCom",
+    "name": "Capellan Commonality",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CC",
+    "name": "Capellan Confederation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CH",
+    "name": "Capellan Hegemony",
+    "comment": "early pre-Capellan Confederation states",
+    "": ""
+  },
+  {
+    "tag": "CI",
+    "name": "Chainelane Isles",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CM",
+    "name": "Chaos March",
+    "comment": "Bryant 3063",
+    "": ""
+  },
+  {
+    "tag": "CTF",
+    "name": "Chesterton Trade Federation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CF",
+    "name": "Circinus Federation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "C",
+    "name": "Clan (General)",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CBS",
+    "name": "Clan Blood Spirit",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CBS(H)",
+    "name": "Clan Blood Spirit (Hidden)",
+    "comment": "is this assigned to Colleen? or any system other than Colleen?",
+    "": ""
+  },
+  {
+    "tag": "CBR",
+    "name": "Clan Burrock",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CCC",
+    "name": "Clan Cloud Cobra",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CCY",
+    "name": "Clan Coyote",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CDS",
+    "name": "Clan Diamond Shark",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CFM",
+    "name": "Clan Fire Mandrill",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CGB",
+    "name": "Clan Ghost Bear",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CGS",
+    "name": "Clan Goliath Scorpion",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CHH",
+    "name": "Clan Hells Horses",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CIH",
+    "name": "Clan Ice Hellion",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CJF",
+    "name": "Clan Jade Falcon",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CNC",
+    "name": "Clan Nova Cat",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSF",
+    "name": "Clan Sea Fox",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSJ",
+    "name": "Clan Smoke Jaguar",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSR",
+    "name": "Clan Snow Raven",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSA",
+    "name": "Clan Star Adder",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSV",
+    "name": "Clan Steel Viper",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CSL",
+    "name": "Clan Stone Lion",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CWF",
+    "name": "Clan Wolf",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "CoF",
+    "name": "Coalition Forces",
+    "comment": "appear to all be WoB Protectorate worlds liberated earlier than collapse of WoB but prior to the formation of Republic of the Sphere (e.g. Dubhe 3079)",
+    "": ""
+  },
+  {
+    "tag": "CS",
+    "name": "ComStar",
+    "comment": "Sol",
+    "": ""
+  },
+  {
+    "tag": "CS(H)",
+    "name": "ComStar (Hidden)",
+    "comment": "(H) appears to be for systems or settlements hidden from general knowledge; is this abbreviation assigned to the hidden WoB systems?",
+    "": ""
+  },
+  {
+    "tag": "D(CC",
+    "name": "D(CC,FWL); D(CC,FS)",
+    "comment": "Disputed Ownership e.g. Menkalinan, 3025, D(CC,FWL)",
+    "": ""
+  },
+  {
+    "tag": "D(DC",
+    "name": "D(DC,FS); D(DC,WB); D(DC,I)",
+    "comment": "several",
+    "": ""
+  },
+  {
+    "tag": "D(FS",
+    "name": "D(FS,DC); D(FS,WB); D(FS,TC)",
+    "comment": "several",
+    "": ""
+  },
+  {
+    "tag": "D(LC",
+    "name": "D(LC,DC); D(LC,CJF); D(LC,FWL)",
+    "comment": "several",
+    "": ""
+  },
+  {
+    "tag": "D(CGS,CCC)",
+    "name": "Disputed Giant Scorpions and Cloud Cobra",
+    "comment": "only Roche",
+    "": ""
+  },
+  {
+    "tag": "D(I,C)",
+    "name": "Disputed Independent and Clans",
+    "comment": "Dagda 2821",
+    "": ""
+  },
+  {
+    "tag": "D(CJF,LC)",
+    "name": "Disputed Jade Falcon and Lyran Commonwealth",
+    "comment": "several",
+    "": ""
+  },
+  {
+    "tag": "D(LA,CJF)",
+    "name": "Disputed Lyran Alliance and Jade Falcon",
+    "comment": "only Great X",
+    "": ""
+  },
+  {
+    "tag": "D(MC,FS)",
+    "name": "Disputed Malagrotto and FedSuns",
+    "comment": "Armington, Csomad, Vackisujfalu",
+    "": ""
+  },
+  {
+    "tag": "DC",
+    "name": "Draconis Combine",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DA",
+    "name": "Duchy of Andurien",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DGM",
+    "name": "Duchy of Graham-Marik",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DL",
+    "name": "Duchy of Liao",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DO",
+    "name": "Duchy of Oriente",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DoO",
+    "name": "Duchy of Orloff",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DS",
+    "name": "Duchy of Small",
+    "comment": "two systems in the Chaos March, briefly",
+    "": ""
+  },
+  {
+    "tag": "DT",
+    "name": "Duchy of Tamarind-Abbey",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "DTA",
+    "name": "Duchy of Tamarind-Abbey",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "EF",
+    "name": "Elysian Fields",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "EI",
+    "name": "Escorpión Imperio",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FCF",
+    "name": "Federated Commonwealth (FedSuns)",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FCL",
+    "name": "Federated Commonwealth (Lyran)",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FS",
+    "name": "Federated Suns",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FO",
+    "name": "Federation of Oriente",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FoS",
+    "name": "Federation of Skye",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FCo",
+    "name": "Ferris Collective",
+    "comment": "Ferris 3151",
+    "": ""
+  },
+  {
+    "tag": "FvC",
+    "name": "Filtvelt Coalition",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FFR",
+    "name": "Finmark Free Republic",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FR",
+    "name": "Free Rasalhague Republic",
+    "comment": "Tukayyid 3049",
+    "": ""
+  },
+  {
+    "tag": "FWL",
+    "name": "Free Worlds League",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "FrR",
+    "name": "Fronc Reaches",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "GL",
+    "name": "Galatean League",
+    "comment": "Galatea 3151",
+    "": ""
+  },
+  {
+    "tag": "GBD",
+    "name": "Ghost Bear Dominion",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "GV",
+    "name": "Greater Valkyrate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "HL",
+    "name": "Hanseatic League",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "IP",
+    "name": "Illyrian Pallatinate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "I",
+    "name": "Independant?",
+    "comment": "Inhabited?",
+    "": ""
+  },
+  {
+    "tag": "IE",
+    "name": "Intersteller Expeditions",
+    "comment": "should only be a few far-flung systems in the Periphery",
+    "": ""
+  },
+  {
+    "tag": "JF",
+    "name": "JàrnFòlk",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "KP",
+    "name": "Kittery Prefecture",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "LR",
+    "name": "Liao Republic",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "LL",
+    "name": "Lothian League",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "LA",
+    "name": "Lyran Alliance",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "LC",
+    "name": "Lyran Commonwealth",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MOC",
+    "name": "Magistracy of Canopus",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MC",
+    "name": "Malagrotta Cooperative",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MaC",
+    "name": "Malthus Confederation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MH",
+    "name": "Marian Hegemony",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MCM",
+    "name": "Marik Commonwealth",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MR",
+    "name": "Marik Commonwealth",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MSC",
+    "name": "Marik-Stewart Commonwealth",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MarA",
+    "name": "Marlette Association",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MV",
+    "name": "Morgraine's Valkyrate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MA",
+    "name": "Mosiro Archipelago",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "MuC",
+    "name": "Muskegon Coalition",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "NCR",
+    "name": "New Colony Region",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "NDC",
+    "name": "New Delphi Compact",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "NOC",
+    "name": "New Oberon Confederation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "NC",
+    "name": "Nueva Castille",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "OC",
+    "name": "Oberon Confederation",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "OZP",
+    "name": "Ohrenson-Zion Province",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "OP",
+    "name": "Oriente Protectorate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "OA",
+    "name": "Outworlds Alliance",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "OMA",
+    "name": "Ozawa Mercantile Association",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "PG",
+    "name": "Principality of Gibson",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "PoR",
+    "name": "Principality of Rasalhague",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "PR",
+    "name": "Principality of Regulus",
+    "comment": "see Muscida 3079",
+    "": ""
+  },
+  {
+    "tag": "RP",
+    "name": "Principality of Regulus",
+    "comment": "see Muscida 2271",
+    "": ""
+  },
+  {
+    "tag": "PD",
+    "name": "Protectorate of Donegal",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RU",
+    "name": "Ragnarök Union",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RD",
+    "name": "Rasalhague Dominion",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RA",
+    "name": "Raven Alliance",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RF",
+    "name": "Regulan Fiefs",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RFS",
+    "name": "Regulan Free States",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RB",
+    "name": "Republic of the Barrens",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RS",
+    "name": "Republic of the Sphere",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RC",
+    "name": "Rim Collection",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RCM",
+    "name": "Rim Commonality",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RT",
+    "name": "Rim Territories",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RW",
+    "name": "Rim Worlds Republic",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "RW(H)",
+    "name": "Rim Worlds Republic (Hidden)",
+    "comment": "Rim Worlds Republic Outpost 27, 2750",
+    "": ""
+  },
+  {
+    "tag": "ST",
+    "name": "Saiph Triumvirate",
+    "comment": "three systems in the Chaos March, briefly",
+    "": ""
+  },
+  {
+    "tag": "SS",
+    "name": "Sarna Supremacy",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SE",
+    "name": "Scorpion Empire",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SA",
+    "name": "Senatorial Alliance",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SCo",
+    "name": "Sian Commonwealth",
+    "comment": "Stewart and 4-5 others in the 2200s+",
+    "": ""
+  },
+  {
+    "tag": "SHC",
+    "name": "Silver Hawks Coalition",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SIC",
+    "name": "St. Ives Compact",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SIMA",
+    "name": "St. Ives Mercantile Association",
+    "comment": "aka St. Ives Mercantile League",
+    "": ""
+  },
+  {
+    "tag": "SLIE",
+    "name": "Star League in Exile",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "SC",
+    "name": "Stewart Confederation",
+    "comment": "Sirius and three others in the 2790s",
+    "": ""
+  },
+  {
+    "tag": "SKC",
+    "name": "Styk Commonality",
+    "comment": "two systems in the Chaos March, briefly",
+    "": ""
+  },
+  {
+    "tag": "TamP",
+    "name": "Tamar Pact",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TC",
+    "name": "Taurian Concordat",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "THW",
+    "name": "Taurian Homeworlds",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TCC",
+    "name": "Terracap Confederation",
+    "comment": "two systems in the Chaos March, briefly",
+    "": ""
+  },
+  {
+    "tag": "TA",
+    "name": "Terran Alliance",
+    "comment": "could also be the Turkina Ascendency, for a very brief period of time",
+    "": ""
+  },
+  {
+    "tag": "TH",
+    "name": "Terran Hegemony",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "THa",
+    "name": "The Havens",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TP",
+    "name": "The Protectorate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TR",
+    "name": "The Remnant",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TFR",
+    "name": "Tikinov Free Republic",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TGU",
+    "name": "Tikinov Grand Union",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TiC",
+    "name": "Timbuktu Collective",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "TD",
+    "name": "Tortuga Dominions",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "UHC",
+    "name": "United Hindu Collective",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "VM",
+    "name": "Vesper Marches",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "WE",
+    "name": "Wolf Empire",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "WB(H)",
+    "name": "Word of Blake (Hidden)",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "WB",
+    "name": "Word of Blake Protectorate",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "A(WE)",
+    "name": "No Record",
+    "comment": "Also no Record",
+    "": "A for abondoned; don't know what (WE) is for"
+  },
+  {
+    "tag": "I(H)",
+    "name": "Independent",
+    "comment": "",
+    "": ""
+  },
+  {
+    "tag": "I(X)",
+    "name": "Independent",
+    "comment": "Only Saggina",
+    "": ""
+  },
+  {
+    "tag": "U",
+    "name": "No Record",
+    "comment": "No Record",
+    "": ""
+  },
+  {
+    "tag": "U(X)",
+    "name": "No Record",
+    "comment": "Only Saggina",
+    "": ""
+  }
+]
